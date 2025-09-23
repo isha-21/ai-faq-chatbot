@@ -1,0 +1,19 @@
+{
+  "docId": "03e91e3c-7919-4512-b86a-ec871c2406d1",
+  "filename": "Task.txt",
+  "originalPath": "data/uploads/1758530578441-Task.txt",
+  "parsedPages": null,
+  "textLength": 487,
+  "chunks": [
+    {
+      "chunkId": "03e91e3c-7919-4512-b86a-ec871c2406d1--0",
+      "docId": "03e91e3c-7919-4512-b86a-ec871c2406d1",
+      "filename": "Task.txt",
+      "chunkIndex": 0,
+      "text": "wajp(Write a java program) to print # 5 times vertically? wajp to print # 5 times Horizontally? wajp to print multiple of 3 upto 10 times wajp to print “HI” 3 times using do while loop. wajp to print “HI” 1 time using do while loop. wajp to print “HI” infinite times using do while loop wajp to print number between a and b (take input a and b from user using Scanner) wajp to print only even number(use conditional) between a and b (take input a and b from user using Scanner)",
+      "startChar": 0,
+      "endChar": 477,
+      "createdAt": "2025-09-22T08:42:58.454Z"
+    }
+  ]
+}
