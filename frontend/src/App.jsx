@@ -1,15 +1,13 @@
 import { useEffect, useState } from "react";
+import ChatBox from "./components/ChatBox";
 
 function App() {
-  const [status, setStatus] = useState("");
-
-  useEffect(() => {
-    fetch("http://localhost:5000/health")
-      .then((res) => res.json())
-      .then((data) => setStatus(data.message));
-  }, []);
-
-  return <h1>{status || "Loading..."}</h1>;
+  return (
+    <div style={{ padding: "2rem", fontFamily: "sans-serif" }}>
+      <h1>AI FAQ Chatbot</h1>
+      <ChatBox />
+    </div>
+  );
 }
 
 export default App;
