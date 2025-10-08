@@ -1,0 +1,19 @@
+{
+  "docId": "aae693fe-de49-4957-8fb8-c275e520c996",
+  "filename": "test.pdf",
+  "originalPath": "data/uploads/1759912236960-test.pdf",
+  "parsedPages": 1,
+  "textLength": 690,
+  "chunks": [
+    {
+      "chunkId": "aae693fe-de49-4957-8fb8-c275e520c996--0",
+      "docId": "aae693fe-de49-4957-8fb8-c275e520c996",
+      "filename": "test.pdf",
+      "chunkIndex": 0,
+      "text": "Q1: What is Binary Search? A1: Binary Search is an efficient algorithm to find an item in a sorted array by repeatedly dividing the search interval in half. Q2: What is a Stack in data structures? A2: A Stack is a linear data structure which follows the Last In First Out (LIFO) principle. Q3: What is a Queue? A3: A Queue is a linear data structure which follows the First In First Out (FIFO) principle. Q4: What is Node.js? A4: Node.js is a JavaScript runtime built on Chrome’s V8 engine that allows running JS on the server side. Q5: What is Express.js? A5: Express.js is a minimal and flexible Node.js web application framework that provides robust features for building APIs.",
+      "startChar": 0,
+      "endChar": 680,
+      "createdAt": "2025-10-08T08:30:37.032Z"
+    }
+  ]
+}

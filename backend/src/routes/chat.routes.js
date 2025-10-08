@@ -7,7 +7,7 @@ const router = express.Router();
 router.post("/chat", async (req, res) => {
   try {
     const { sessionId, message } = req.body;
-    const response = await handleChat(message, sessionId);
+    const response = await handleChat(message, { sessionId });
     res.json(response);
   } catch (err) {
     console.error("Chat error:", err);
@@ -16,3 +16,4 @@ router.post("/chat", async (req, res) => {
 });
 
 export default router;
+

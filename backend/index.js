@@ -18,7 +18,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.use("/api/upload", uploadRouter);
+app.use("/api/upload", uploadRouter); 
 app.use("/api", ingestRoute);
 app.use("/api", queryRoute);
 

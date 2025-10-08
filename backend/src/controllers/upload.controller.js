@@ -44,6 +44,7 @@ export async function handleUpload(req, res) {
       };
     });
 
+
       // persist document and chunk data
       const outPath = `data/documents/${docId}.json`;
       await fs.writeJson(outPath, {

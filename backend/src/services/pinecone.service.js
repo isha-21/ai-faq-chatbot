@@ -24,7 +24,9 @@ export async function upsertVectors(vectors, { namespace = "" } = {}) {
 /**
  * Query Pinecone by vector
  */
-export async function queryVector(vector, { topK = 5, namespace = "" } = {}) {
+
+
+export async function queryVector(vector, { topK = 5, namespace = "", includeMetadata = true } = {}) {
   if (!indexClient) throw new Error("Pinecone not initialized");
 
   const filter = namespace ? { namespace: namespace } : undefined;
@@ -32,7 +34,7 @@ export async function queryVector(vector, { topK = 5, namespace = "" } = {}) {
   const resp = await indexClient.query({
     vector,
     topK,
-    includeMetadata: true,
+    includeMetadata,
     filter, // <-- replaced namespace with filter as was not supported in latest pinecode versions.
   });
 
